@@ -129,3 +129,10 @@ Once the code is uploaded and the PCB is assembled:
 
 ## 👤 Author
 **Mert Konyar** – Electrical & Electronics Engineering · [Portfolio](https://mert-portfolio.web.app/) · [GitHub](https://github.com/lThePhysicist)
+
+## Hardware (designed by Mert Konyar)
+
+<p align="center"><img src="docs/hardware/pcb_3d.jpg" width="48%" alt="PCB 3D render"> <img src="docs/hardware/pcb_top.jpg" width="48%" alt="PCB top view"></p>
+
+
+**Interactive 3D:** open [`docs/hardware/pcb.stl`](docs/hardware/pcb.stl) on GitHub to rotate and zoom the assembled board in the browser, or view it in color on [mert-portfolio.web.app](https://mert-portfolio.web.app/portfolio.html).
